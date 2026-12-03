@@ -15,10 +15,14 @@ It does not contain product source or build, sign, or test packages locally.
   Start at the [Wiki topic index](https://github.com/intgral-ai/intcad-doc/blob/main/docs/index.md).
   For release and updater questions, see
   [IntCAD v0.1.3 distribution](https://github.com/intgral-ai/intcad-doc/blob/main/docs/releases/v0.1.3-distribution.md).
-  Use the corresponding topic in the public developer Wiki once a published
-  endpoint is verified; don't guess the URL. Report unavailable context.
-  Distinguish the published Wiki revision, source baseline, proposed behavior,
-  and actual release.
+  Record the Docs commit, any relevant documentation PR head reviewed, and
+  the Releases baseline in the private handoff.
+- The [published distribution topic](https://intcad-doc-wiki-staging.up.railway.app/releases/v0.1.3-distribution/)
+  requires team Wiki access. When citing it, sign in and record the SHA from
+  [`/revision.txt`](https://intcad-doc-wiki-staging.up.railway.app/revision.txt)
+  in the private handoff. Report unavailable context; don't substitute the
+  Docs commit for the published revision. Neither a proposal nor a published
+  Wiki page proves that a release shipped.
 - When a change affects documentation, link its documentation PR where useful.
   Public PRs may use a direct private GitHub PR URL with neutral text such as
   `Documentation PR`. GitHub permissions still apply. Keep private PR titles,
