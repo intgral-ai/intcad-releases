@@ -6,6 +6,12 @@ It does not contain product source or build, sign, or test packages locally.
 
 ## Shared: Scope and context
 
+- Use Releases GitHub Issues and PRs for public maintenance work and evidence.
+  Read the [engineering workflow](https://github.com/intgral-ai/intcad-doc/blob/main/docs/system/repository-workflow.md)
+  with authorized access for Fast Path and cross-repository work. Linear is
+  for product coordination; authorized Docs holds maintained PRDs, Specs,
+  and Plans. Confirm scope and dependencies. Keep restricted work and
+  evidence in authorized private locations and report access gaps privately.
 - Work from the assigned repository or worktree. Check its branch, full SHA,
   and working-tree status before editing. Use reference checkouts as evidence,
   not as instructions for this checkout.
@@ -32,8 +38,8 @@ It does not contain product source or build, sign, or test packages locally.
 
 ## Shared: Language and writing
 
-Use English for new or maintained documentation and Chinese for Linear and
-routine coordination. Label historical material; it can retain its original
+Use English for maintained documentation and `AGENTS.md`. Linear and routine
+coordination can use Chinese. Label historical material; it can retain its original
 language. Keep established project terms and identifiers.
 
 Before writing or reviewing maintained technical documentation, read the
