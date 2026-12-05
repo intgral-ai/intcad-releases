@@ -36,6 +36,11 @@ Use English for new or maintained documentation and Chinese for Linear and
 routine coordination. Label historical material; it can retain its original
 language. Keep established project terms and identifiers.
 
+Before writing or reviewing maintained technical documentation, read the
+[documentation maintenance standard](https://github.com/intgral-ai/intcad-doc/blob/main/docs/system/repository-workflow.md#documentation-navigability-standard).
+In the handoff, name the sections reviewed and evidence checked, and report
+any gaps. If you cannot read the standard, say so; do not claim compliance.
+
 Before substantial writing or revisions, including PR descriptions and Linear
 tickets, read the applicable full original Google pages, including examples and
 exceptions. Record the URLs consulted and any retrieval gaps:
