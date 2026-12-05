@@ -8,8 +8,9 @@ It does not contain product source or build, sign, or test packages locally.
 
 - Use Releases GitHub Issues and PRs for public maintenance work and evidence.
   Read the [engineering workflow](https://github.com/intgral-ai/intcad-doc/blob/main/docs/system/repository-workflow.md)
-  with authorized access for Fast Path and cross-repository work. Linear is
-  for product coordination; authorized Docs holds maintained PRDs, Specs,
+  with authorized access. Use Fast Path for clear, low-risk maintenance and
+  Spec-driven Path when a separate design is needed. Linear is for product
+  coordination; authorized Docs holds maintained PRDs, Specs,
   and Plans. Confirm scope and dependencies. Keep restricted work and
   evidence in authorized private locations and report access gaps privately.
 - Work from the assigned repository or worktree. Check its branch, full SHA,
