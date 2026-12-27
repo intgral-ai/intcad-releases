@@ -24,9 +24,9 @@ It does not contain product source or build, sign, or test packages locally.
   [IntCAD v0.1.3 distribution](https://github.com/intgral-ai/intcad-doc/blob/main/docs/releases/v0.1.3-distribution.md).
   Record the Docs commit, any relevant documentation PR head reviewed, and
   the Releases baseline in the private handoff.
-- The [published distribution topic](https://intcad-doc-wiki-staging.up.railway.app/releases/v0.1.3-distribution/)
+- The [published distribution topic](https://intcad-doc-wiki-wiki.up.railway.app/releases/v0.1.3-distribution/)
   requires team Wiki access. When citing it, sign in and record the SHA from
-  [`/revision.txt`](https://intcad-doc-wiki-staging.up.railway.app/revision.txt)
+  [`/revision.txt`](https://intcad-doc-wiki-wiki.up.railway.app/revision.txt)
   in the private handoff. Report unavailable context; don't substitute the
   Docs commit for the published revision. Neither a proposal nor a published
   Wiki page proves that a release shipped.
